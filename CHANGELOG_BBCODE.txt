@@ -1,0 +1,31 @@
+[b][COLOR="Orange"]Version 2026.10.20.03.37[/COLOR]: [COLOR="Gray"][i](10/20/2026)[/i][/COLOR][/b]
+
+[SIZE="2"][b][COLOR="RoyalBlue"]Technical Style & Logic:[/COLOR][/b][/SIZE]
+[LIST]
+[*] Group Sync options show on [COLOR="#FF69B4"]PC[/COLOR] in gamepad mode. [COLOR="Gray"][i](hidden before)[/i][/COLOR]
+[*] No longer switches off Beam Me Up's teleport animation; Permanent Memento just waits for it.
+[*] [COLOR="Lime"]Added[/COLOR] [COLOR="Lime"]BeamMeUp as an optional dependency[/COLOR], so it loads first and the wait for its animation is never skipped.
+[*] [COLOR="#FF6347"]Fixed[/COLOR] [COLOR="#FF6347"]Pause[/COLOR] on Moving going stale while the status window was off or only shown in menus.
+[*] The status window updates once a second. [COLOR="Gray"][i](ten times a second before)[/i][/COLOR]
+[*] The HUD and menu displays keep their own spot, size and scale in keyboard and gamepad mode on [COLOR="#FF69B4"]PC[/COLOR].
+[/LIST]
+
+[SIZE="2"][b][COLOR="RoyalBlue"]Group Sync:[/COLOR][/b][/SIZE]
+[LIST]
+[*] Without [COLOR="#FF69B4"]LibGroupBroadcast[/COLOR] the Sync module stays unloaded: no commands, settings or buttons, and the wizard only offers to unload Migration.
+[/LIST]
+
+[SIZE="2"][b][COLOR="RoyalBlue"]Bug Report:[/COLOR][/b][/SIZE]
+[LIST]
+[*] [COLOR="Lime"]Added[/COLOR] [COLOR="Lime"]every setting[/COLOR] to the Settings part, including the active memento, Sync Settings and both UI scales.
+[*] UI Mode shows HUD or Menu instead of ON or OFF.
+[*] Opens on [COLOR="#FF69B4"]console[/COLOR] and in gamepad mode on [COLOR="#FF69B4"]PC[/COLOR], with stick controls and Options on Y.
+[*] [COLOR="#00FFFF"]/pmembugreport[/COLOR] and [COLOR="#00FFFF"]/pmembug[/COLOR] work on [COLOR="#FF69B4"]console[/COLOR] too now.
+[/LIST]
+
+[SIZE="2"][b][COLOR="RoyalBlue"]Settings Menu:[/COLOR][/b][/SIZE]
+[LIST]
+[*] Move UI [COLOR="Gray"][i](Sticks)[/i][/COLOR] is Move and resize UI [COLOR="Gray"][i](Sticks)[/i][/COLOR] now: the left stick resizes the window.
+[*] [COLOR="Lime"]Added[/COLOR] [COLOR="Lime"]Background Opacity[/COLOR] [COLOR="Gray"][i](%)[/i][/COLOR] for the status window, kept per mode on [COLOR="#FF69B4"]PC[/COLOR].
+[*] [COLOR="#FF6347"]Fixed[/COLOR] [COLOR="#FF6347"]Delete All Per-Character Profiles also deleting the account-wide settings; they stay as they were now[/COLOR].
+[/LIST]

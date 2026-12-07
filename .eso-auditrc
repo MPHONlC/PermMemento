@@ -1,0 +1,14 @@
+addon = "PermMemento"
+
+libraries = {
+    "LibAPH",
+}
+
+globals = {
+    "PermMementoCore",
+}
+
+compatible_addons = {
+    "BMU",
+    "PP",
+}
