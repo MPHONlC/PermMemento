@@ -1,4 +1,4 @@
-### Version 2026.12.08.22.55 [ December 8th 2026 ]
+### Version 2026.12.09.01.04 [ December 9th 2026 ]
 *   **Technical Style & Logic:**
     *   Group Sync options show on PC in gamepad mode. (hidden before)
     *   No longer switches off Beam Me Up's teleport animation; Permanent Memento just waits for it.
