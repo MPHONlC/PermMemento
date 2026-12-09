@@ -1,3 +1,7 @@
+### Version 2026.12.09.08.13 [ December 9th 2026 ]
+*   **Technical Style & Logic:**
+    *   Removed an extra check for the ability duration.
+
 ### Version 2026.12.09.01.04 [ December 9th 2026 ]
 *   **Technical Style & Logic:**
     *   Group Sync options show on PC in gamepad mode. (hidden before)

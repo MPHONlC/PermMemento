@@ -1,30 +1,4 @@
-### Version 2026.12.09.01.04 <sub>*(12/09/2026)*</sub>
+### Version 2026.12.09.08.13 <sub>*(12/09/2026)*</sub>
 
 #### Technical Style & Logic
-* Group Sync options show on PC in gamepad mode. (hidden before)
-* No longer switches off Beam Me Up's teleport animation; Permanent Memento just waits for
-  it.
-* Added BeamMeUp as an optional dependency, so it loads first and the wait for its
-  animation is never skipped.
-* Fixed Pause on Moving going stale while the status window was off or only shown in
-  menus.
-* The status window updates once a second. (ten times a second before)
-* The HUD and menu displays keep their own spot, size and scale in keyboard and gamepad
-  mode on PC.
-
-#### Group Sync
-* Without <kbd>LibGroupBroadcast</kbd> the Sync module stays unloaded: no commands,
-  settings or buttons, and the wizard only offers to unload Migration.
-
-#### Bug Report
-* Added every setting to the Settings part, including the active memento, Sync Settings
-  and both UI scales.
-* UI Mode shows HUD or Menu instead of ON or OFF.
-* Opens on console and in gamepad mode on PC, with stick controls and Options on Y.
-* <kbd>/pmembugreport</kbd> and <kbd>/pmembug</kbd> work on console too now.
-
-#### Settings Menu
-* Move UI (Sticks) is Move and resize UI (Sticks) now: the left stick resizes the window.
-* Added Background Opacity (%) for the status window, kept per mode on PC.
-* Fixed Delete All Per-Character Profiles also deleting the account-wide settings; they
-  stay as they were now.
+* Removed an extra check for the ability duration.
