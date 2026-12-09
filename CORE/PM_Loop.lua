@@ -305,7 +305,7 @@ local function resolve_memento_duration_ms(c_id, r_id, begin_s, end_s)
 	if begin_s and end_s and end_s > begin_s then
 		return zo_floor((end_s - begin_s) * 1000 + 0.5)
 	end
-	if r_id and r_id > 0 and GetAbilityDuration then
+	if r_id and r_id > 0 then
 		local ab_dur = GetAbilityDuration(r_id)
 		if ab_dur and ab_dur > 0 then return ab_dur end
 	end
