@@ -1,0 +1,4 @@
+### Version 2026.12.09.08.13 <sub>*(12/09/2026)*</sub>
+
+#### Technical Style & Logic
+* Removed an extra check for the ability duration.
