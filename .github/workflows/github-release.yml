@@ -101,10 +101,10 @@ jobs:
         with:
           addon_name: 'PermMemento'
 
-      - name: Build addon zip (excludes anything in .build-ignore)
+      - name: Build addon zip (manifest files, BuildHash.lua, CHANGELOG.md, LICENSE.md)
         run: |
           mkdir -p /tmp/build/PermMemento
-          rsync -a --exclude-from=.build-ignore --exclude='.*' --exclude='__*' ./ /tmp/build/PermMemento/
+          python3 .github/scripts/build_zip.py ./ /tmp/build/PermMemento
           cd /tmp/build && zip -r PermMemento-${{ steps.version.outputs.display_version }}.zip PermMemento
           echo "zip_file=/tmp/build/PermMemento-${{ steps.version.outputs.display_version }}.zip" >> "$GITHUB_ENV"
 
